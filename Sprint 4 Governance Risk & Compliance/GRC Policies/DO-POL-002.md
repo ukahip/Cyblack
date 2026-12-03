@@ -1,7 +1,5 @@
 # DO-POL-002 Information Classification Policy
 
-Nov 16, 2026 · @Orion
-
 **Desert Oil** · Version 1.0 · Classification: Internal
 
 ## Document control
